@@ -1,0 +1,21 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Dependencias de PHP y JavaScript
+/vendor/
+/node_modules/
+/src/vendor/
+/src/node_modules/
+
+# Archivos de logs
+*.log
+
+# Base de datos SQLite
+*.sqlite
+*.sqlite-journal
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
